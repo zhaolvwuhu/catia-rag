@@ -1,0 +1,27 @@
+{
+  "session_meta": {
+    "project_name": "Hull_Block_501",
+    "export_time": "2026-04-22T15:47:35Z",
+    "active_grid_system": "Main_Ship_Grid",
+    "session_id": "sample-session-001"
+  },
+  "grid_dictionary": {
+    "transverse_frames": [
+      {"id": "Grid:Frame_10", "name": "Frame 10", "coord_x": 10000.0, "unit": "mm"},
+      {"id": "Grid:Frame_15", "name": "Frame 15", "coord_x": 15000.0, "unit": "mm"}
+    ],
+    "longitudinal_planes": [
+      {"id": "Grid:L_Bhd_Center", "name": "Centerline", "coord_y": 0.0, "unit": "mm"},
+      {"id": "Grid:L_Bhd_P15", "name": "Portside 15m", "coord_y": -15000.0, "unit": "mm"}
+    ],
+    "decks": [
+      {"id": "Grid:Deck_01", "name": "Main Deck", "coord_z": 8000.0, "unit": "mm"},
+      {"id": "Grid:Deck_02", "name": "Upper Deck", "coord_z": 12000.0, "unit": "mm"}
+    ]
+  },
+  "semantic_aliases": {
+    "主甲板": "Grid:Deck_01",
+    "中纵舱壁": "Grid:L_Bhd_Center",
+    "10号肋位": "Grid:Frame_10"
+  }
+}

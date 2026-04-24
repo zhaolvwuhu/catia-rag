@@ -1,0 +1,86 @@
+[
+  {
+    "id": "c1",
+    "category": "concept",
+    "query_zh": "CATIA 自动化里 COM 接口的基类是什么？QueryInterface 在哪一层？",
+    "gold_paths": ["generated/interfaces/System/interface_CATBaseUnknown_14959.htm"],
+    "gold_keywords": ["CATBaseUnknown", "QueryInterface"]
+  },
+  {
+    "id": "c2",
+    "category": "concept",
+    "query_zh": "设置参数存储和读写通常用哪个 Setting 相关的对象？",
+    "gold_paths": ["generated/interfaces/System/interface_SettingRepository_20344.htm"],
+    "gold_keywords": ["SettingRepository", "GetAttr"]
+  },
+  {
+    "id": "c3",
+    "category": "concept",
+    "query_zh": "IDispatch 和自动化脚本里动态调用有什么关系？",
+    "gold_paths": ["generated/interfaces/System/interface_IDispatch_9119.htm"],
+    "gold_keywords": ["IDispatch"]
+  },
+  {
+    "id": "a1",
+    "category": "acronym_api",
+    "query_zh": "CATBaseUnknown 接口文档在哪？",
+    "gold_paths": ["generated/interfaces/System/interface_CATBaseUnknown_14959.htm"],
+    "gold_keywords": ["CATBaseUnknown"]
+  },
+  {
+    "id": "a2",
+    "category": "acronym_api",
+    "query_zh": "SettingRepository GetAttr 方法签名",
+    "gold_paths": ["generated/interfaces/System/interface_SettingRepository_20344.htm"],
+    "gold_keywords": ["GetAttr", "CATBSTR"]
+  },
+  {
+    "id": "a3",
+    "category": "acronym_api",
+    "query_zh": "IUnknown Release AddRef 在 System 框架里的说明",
+    "gold_paths": ["generated/interfaces/SystemTS/interface_IUnknown_9532.htm"],
+    "gold_keywords": ["IUnknown", "Release"]
+  },
+  {
+    "id": "m1",
+    "category": "colloquial",
+    "query_zh": "我想在脚本里批量改系统设置项，该用哪个仓库对象来按名字取属性？",
+    "gold_paths": ["generated/interfaces/System/interface_SettingRepository_20344.htm"],
+    "gold_keywords": ["SettingRepository", "attribute"]
+  },
+  {
+    "id": "m2",
+    "category": "colloquial",
+    "query_zh": "扩展 CATIA 接口时提到的抽象基类，管引用计数和 QueryInterface 的那个叫什么？",
+    "gold_paths": ["generated/interfaces/System/interface_CATBaseUnknown_14959.htm"],
+    "gold_keywords": ["CATBaseUnknown", "AddRef"]
+  },
+  {
+    "id": "m3",
+    "category": "colloquial",
+    "query_zh": "自动化里集合类型 Collection 怎么遍历子对象？",
+    "gold_paths": ["generated/interfaces/System/interface_Collection_10201.htm"],
+    "gold_keywords": ["Collection", "Count"]
+  },
+  {
+    "id": "m4",
+    "category": "colloquial",
+    "query_zh": "脚本访问许可证相关设置时可能看到的 License 设置接口叫什么？",
+    "gold_paths": ["generated/interfaces/System/interface_LicenseSettingAtt_19482.htm"],
+    "gold_keywords": ["LicenseSettingAtt"]
+  },
+  {
+    "id": "c4",
+    "category": "concept",
+    "query_zh": "AnyObject 在自动化对象层次里扮演什么角色？",
+    "gold_paths": ["generated/interfaces/System/interface_AnyObject_9080.htm"],
+    "gold_keywords": ["AnyObject"]
+  },
+  {
+    "id": "a4",
+    "category": "acronym_api",
+    "query_zh": "CATVariant typedef 定义在哪里？",
+    "gold_paths": ["generated/interfaces/System/typedef_CATVariant_8495.htm"],
+    "gold_keywords": ["CATVariant"]
+  }
+]

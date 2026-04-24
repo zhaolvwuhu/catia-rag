@@ -1,0 +1,18 @@
+# Qdrant Server：允许多进程/多客户端并发访问（解决嵌入式 qdrant_local 单实例锁）。
+# 启动：docker compose up -d
+# 停止：docker compose down
+# 数据卷名 catia-rag_qdrant_storage，删除卷会清空向量库。
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    restart: unless-stopped
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    environment:
+      QDRANT__SERVICE__GRPC_PORT: 6334
+
+volumes:
+  qdrant_storage:

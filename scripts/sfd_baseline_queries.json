@@ -1,0 +1,38 @@
+{
+  "description": "Phase 0: SFD/Structure-related smoke queries for manual A-path retrieval.",
+  "queries": [
+    {
+      "query": "SFD Structure Functional Design grid reference plane",
+      "expect_path_contains_any": ["generated/interfaces", "English", "Sfd", "Str", "Structure", "Grid", "InfInterfaces"]
+    },
+    {
+      "query": "CATIA Application ActiveEditor automation",
+      "expect_path_contains_any": ["generated/interfaces", "InfInterfaces", "Application", "CAAInf", "English"]
+    },
+    {
+      "query": "stiffener panel ship structure",
+      "expect_path_contains_any": ["generated", "English", "interface", "Automation", "Str", "Sfm", "Sfd"]
+    },
+    {
+      "query": "肋位 甲板 参考网格 结构功能设计",
+      "expect_path_contains_any": ["generated", "English", "interface", "Str", "Sfd", "Inf"]
+    },
+    {
+      "query": "GetSessionService VisuServices",
+      "expect_path_contains_any": ["generated/interfaces", "InfInterfaces", "Application", "GetSessionService"]
+    },
+    {
+      "query": "Part Design HybridBody automation COM",
+      "expect_path_contains_any": ["generated/interfaces", "CATMmrAutomationInterfaces", "English"]
+    },
+    {
+      "query": "reference plane grid system transverse frame",
+      "expect_path_contains_any": ["generated", "English", "interface", "Str", "Sfd", "Grid", "Inf"]
+    },
+    {
+      "query": "opening manhole structure panel",
+      "expect_path_contains_any": ["generated", "English", "interface", "Str", "Sfm", "Sfd"]
+    }
+  ],
+  "notes": "If corpus is empty or subset excludes ship/SFD pages, some queries may not match; script reports pass rate."
+}
